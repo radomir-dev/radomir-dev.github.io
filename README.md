@@ -51,19 +51,19 @@ Most production work lives in private enterprise repos; below are representative
 Small tools I built to fix my own workflow — all open source, all on npm, each with a live demo you can click before installing anything.
 
 ### pr-scene — *TypeScript · Screenshot Pipeline*
-[![pr-scene live demo](https://img.shields.io/badge/pr--scene-live%20demo-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.radomir.dev/pr-scene/)
+[![pr-scene demo](https://img.shields.io/badge/pr--scene-DEMO-6E7681?style=for-the-badge&labelColor=E46243&logo=github&logoColor=white)](https://www.radomir.dev/pr-scene/)
 
 - Renders a believable pull request — comments, checks, reviews, merge state — from plain JSON, so a GitHub Action can show what it does before anyone installs it.
 - Framework-agnostic HTML in one scoped stylesheet; ships with an interactive playground.
 
 ### pollhook — *TypeScript · CLI · GitHub API*
-[![pollhook live demo](https://img.shields.io/badge/pollhook-live%20demo-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.radomir.dev/pollhook/)
+[![pollhook demo](https://img.shields.io/badge/pollhook-DEMO-6E7681?style=for-the-badge&labelColor=0284C7&logo=gnubash&logoColor=white)](https://www.radomir.dev/pollhook/)
 
 - GitHub webhook deliveries without webhooks: polls the REST API with a read-only token and emits GitHub-shaped events, so CI waits and event streams work without admin rights or a public URL.
 - Runs as a CLI and a long-running daemon, with rate-limit handling and a JSON status surface.
 
 ### mui-collage-fab — *React · Material UI · Component Library*
-[![mui-collage-fab live demo](https://img.shields.io/badge/mui--collage--fab-live%20demo-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.radomir.dev/mui-collage-fab/)
+[![mui-collage-fab demo](https://img.shields.io/badge/mui--collage--fab-DEMO-6E7681?style=for-the-badge&labelColor=007FFF&logo=mui&logoColor=white)](https://www.radomir.dev/mui-collage-fab/)
 
 - A Material UI floating action button that reads as one stacked circle and morphs open into a row, two axes or a radial ring, with masks sliding in lockstep with the motion.
 - Mask-based clipping keeps the unfold a single continuous morph; peer dependencies only, so it never ships its own React or MUI.
