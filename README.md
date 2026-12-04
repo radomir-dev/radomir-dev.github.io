@@ -51,25 +51,19 @@ Most production work lives in private enterprise repos; below are representative
 Small tools I built to fix my own workflow — all open source, all on npm, each with a live demo you can click before installing anything.
 
 ### pr-scene — *TypeScript · Screenshot Pipeline*
-[![npm](https://img.shields.io/npm/v/pr-scene?style=for-the-badge&logo=npm&label=npm&color=CB3837)](https://www.npmjs.com/package/pr-scene)
-[![Live demo](https://img.shields.io/badge/Live%20demo-radomir.dev-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.radomir.dev/pr-scene/)
-[![Source](https://img.shields.io/badge/Source-GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radomir-dev/pr-scene)
+[![pr-scene live demo](https://img.shields.io/badge/pr--scene-live%20demo-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.radomir.dev/pr-scene/)
 
 - Renders a believable pull request — comments, checks, reviews, merge state — from plain JSON, so a GitHub Action can show what it does before anyone installs it.
 - Framework-agnostic HTML in one scoped stylesheet; ships with an interactive playground.
 
 ### pollhook — *TypeScript · CLI · GitHub API*
-[![npm](https://img.shields.io/npm/v/pollhook?style=for-the-badge&logo=npm&label=npm&color=CB3837)](https://www.npmjs.com/package/pollhook)
-[![Live demo](https://img.shields.io/badge/Live%20demo-radomir.dev-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.radomir.dev/pollhook/)
-[![Source](https://img.shields.io/badge/Source-GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radomir-dev/pollhook)
+[![pollhook live demo](https://img.shields.io/badge/pollhook-live%20demo-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.radomir.dev/pollhook/)
 
 - GitHub webhook deliveries without webhooks: polls the REST API with a read-only token and emits GitHub-shaped events, so CI waits and event streams work without admin rights or a public URL.
 - Runs as a CLI and a long-running daemon, with rate-limit handling and a JSON status surface.
 
 ### mui-collage-fab — *React · Material UI · Component Library*
-[![npm](https://img.shields.io/npm/v/mui-collage-fab?style=for-the-badge&logo=npm&label=npm&color=CB3837)](https://www.npmjs.com/package/mui-collage-fab)
-[![Live demo](https://img.shields.io/badge/Live%20demo-radomir.dev-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.radomir.dev/mui-collage-fab/)
-[![Source](https://img.shields.io/badge/Source-GitHub-000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/radomir-dev/mui-collage-fab)
+[![mui-collage-fab live demo](https://img.shields.io/badge/mui--collage--fab-live%20demo-8957E5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.radomir.dev/mui-collage-fab/)
 
 - A Material UI floating action button that reads as one stacked circle and morphs open into a row, two axes or a radial ring, with masks sliding in lockstep with the motion.
 - Mask-based clipping keeps the unfold a single continuous morph; peer dependencies only, so it never ships its own React or MUI.
