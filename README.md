@@ -48,7 +48,7 @@ Most production work lives in private enterprise repos; below are representative
 **Additional contributions:** API endpoints, schemas, and comprehensive tests across internal platform services (Node/Nest, TypeScript) plus a customer support suite; champion of API documentation and visible progress tracking.
 
 ## Selected Projects
-Small tools I built to fix my own workflow — all open source, all on npm, each with a live demo you can click before installing anything.
+Small tools I built to fix my own workflow — all open source, each with a live demo you can click before installing anything.
 
 ### pr-scene — *TypeScript · Screenshot Pipeline*
 [![pr-scene demo](https://img.shields.io/badge/pr--scene-DEMO-6E7681?style=for-the-badge&labelColor=E46243&logo=github&logoColor=white)](https://www.radomir.dev/pr-scene/)
@@ -67,6 +67,12 @@ Small tools I built to fix my own workflow — all open source, all on npm, each
 
 - A Material UI floating action button that reads as one stacked circle and morphs open into a row, two axes or a radial ring, with masks sliding in lockstep with the motion.
 - Mask-based clipping keeps the unfold a single continuous morph; peer dependencies only, so it never ships its own React or MUI.
+
+### ricochet-robots — *TypeScript · WebAssembly · Monorepo*
+[![ricochet-robots demo](https://img.shields.io/badge/ricochet--robots-DEMO-6E7681?style=for-the-badge&labelColor=7C3AED&logo=github&logoColor=white)](https://www.radomir.dev/ricochet-robots/vision/)
+
+- A photo of the board becomes a solved board: corner detection and wall recognition run in the page, and the shortest route is searched in a Web Worker, so the photo never leaves the device.
+- npm-workspace monorepo — rules and referee, a solver portfolio, a benchmark harness — where every returned path is replayed by an independent rules engine before it is shown.
 
 ## Career Highlights
 - **15+ years** in software engineering with a primary specialization and expert focus on React, Next.js, and TypeScript architecture.
