@@ -69,7 +69,7 @@ Small tools I built to fix my own workflow — all open source, each with a live
 - Mask-based clipping keeps the unfold a single continuous morph; peer dependencies only, so it never ships its own React or MUI.
 
 ### ricochet-robots-vision — *TypeScript · Computer Vision · Web Workers*
-[![ricochet-robots-vision demo](https://img.shields.io/badge/ricochet--robots--vision-DEMO-6E7681?style=for-the-badge&labelColor=7C3AED&logo=github&logoColor=white)](https://www.radomir.dev/ricochet-robots/vision/)
+[![ricochet-robots-vision demo](https://img.shields.io/badge/ricochet--robots--vision-DEMO-6E7681?style=for-the-badge&labelColor=7C3AED&logo=github&logoColor=white)](https://www.radomir.dev/ricochet-robots/vision/#sample=2026-02-17_IMG_9210&v=00)
 
 - A photo of the board becomes a playable board: corner detection, warp, wall and robot recognition all run in the page, with every piece draggable to correct a bad read.
 - Solving runs in a Web Worker on a WebAssembly engine, and every answer is replayed by an independent rules engine before it is animated; the board is shareable as a 15-character link.
